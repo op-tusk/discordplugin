@@ -1,0 +1,7 @@
+{
+  "name": "DeepSearchScanner",
+  "description": "Automatically scans usernames, server tags, and profiles for inappropriate content.",
+  "author": "Atif",
+  "main": "index.js",
+  "version": "1.0.0"
+}
