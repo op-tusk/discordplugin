@@ -1,0 +1,7 @@
+{
+  "name": "DeepSearchScanner",
+  "description": "Automatically scans usernames and profiles.",
+  "author": "Atif",
+  "main": "https://op-tusk.github.io/discordplugin/index.js",
+  "version": "1.0.0"
+}
