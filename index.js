@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { findByProps } from "@vendetta/metro";
 import { after } from "@vendetta/patcher";
 import { logger } from "@vendetta/utils";
